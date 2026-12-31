@@ -1,0 +1,253 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2027-01-01T02:02:00Z",
+  "title": "Design System: Atulya Juyal — Card Catalog Portfolio",
+  "extensions": {
+    "colorMeta": {
+      "mahogany-deep": {
+        "role": "neutral",
+        "displayName": "Mahogany Room Deep",
+        "canonical": "#140c07",
+        "tonalRamp": [
+          "#0a0604",
+          "#140c07",
+          "#26180f",
+          "#3a2516",
+          "#5a3d26",
+          "#8a684c",
+          "#c2aa93",
+          "#efe6dc"
+        ]
+      },
+      "cobalt-ink": {
+        "role": "primary",
+        "displayName": "Cobalt Library Ink",
+        "canonical": "#274c8c",
+        "tonalRamp": [
+          "#0e1d36",
+          "#18305a",
+          "#274c8c",
+          "#3a66b0",
+          "#5d84c7",
+          "#8baad9",
+          "#c0d2ed",
+          "#eef3fa"
+        ]
+      },
+      "crimson-stamp": {
+        "role": "primary",
+        "displayName": "Crimson Stamp Ink",
+        "canonical": "#b5382b",
+        "tonalRamp": [
+          "#3b110d",
+          "#6a1f17",
+          "#942c21",
+          "#b5382b",
+          "#cf5b4f",
+          "#e0877e",
+          "#f0beb9",
+          "#faeceb"
+        ]
+      },
+      "brass-mid": {
+        "role": "secondary",
+        "displayName": "Brushed Brass",
+        "canonical": "#d7b25f",
+        "tonalRamp": [
+          "#35260b",
+          "#5c4213",
+          "#8a6420",
+          "#b38735",
+          "#d7b25f",
+          "#e8cb84",
+          "#f3e2b2",
+          "#fcf6e6"
+        ]
+      },
+      "linen-paper": {
+        "role": "neutral",
+        "displayName": "Cotton Linen Stock",
+        "canonical": "#f6eedb",
+        "tonalRamp": [
+          "#3b3324",
+          "#5c503a",
+          "#7f7053",
+          "#a89876",
+          "#cbbca0",
+          "#e3d9c3",
+          "#f6eedb",
+          "#fcfaf4"
+        ]
+      },
+      "emerald-clear": {
+        "role": "secondary",
+        "displayName": "Emerald Clear Ink",
+        "canonical": "#1c6b47",
+        "tonalRamp": [
+          "#092417",
+          "#12422c",
+          "#1c6b47",
+          "#2a8c5f",
+          "#4ca97e",
+          "#7ec4a2",
+          "#b7e0cc",
+          "#ebf6f1"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display Serif",
+        "purpose": "Primary Atulya Juyal index-card hero title."
+      },
+      "headline": {
+        "displayName": "Headline Serif",
+        "purpose": "Project, internship, and credentials card headings."
+      },
+      "title": {
+        "displayName": "Title Serif",
+        "purpose": "Reading Table archival sheet titles."
+      },
+      "body": {
+        "displayName": "Body Sans",
+        "purpose": "Scannable prose summaries and resume bullets."
+      },
+      "label": {
+        "displayName": "Mono Label",
+        "purpose": "Call numbers, brass plates, stamps, buttons, and diff lines."
+      }
+    },
+    "shadows": [
+      {
+        "name": "cabinet-mass",
+        "value": "0 28px 64px rgba(0, 0, 0, 0.72)",
+        "purpose": "Grounds the walnut cabinet inside the evening reading room."
+      },
+      {
+        "name": "linen-stack",
+        "value": "0 30px 72px rgba(0, 0, 0, 0.68)",
+        "purpose": "Lifts the active pulled linen card above its tilted siblings."
+      },
+      {
+        "name": "ledger-sheet",
+        "value": "0 20px 44px rgba(0, 0, 0, 0.45)",
+        "purpose": "Seats flat archival summary sheets on the Reading Table."
+      },
+      {
+        "name": "rod-hole-recess",
+        "value": "inset 0 4px 8px rgba(0, 0, 0, 0.72)",
+        "purpose": "Carves depth inside the punched brass-rimmed rod hole."
+      }
+    ],
+    "motion": [
+      {
+        "name": "spring-drawer",
+        "value": "spring(stiffness: 420, damping: 32)",
+        "purpose": "Tactile horizontal drawer pull slide."
+      },
+      {
+        "name": "ease-card-deal",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Smooth 340ms linen card deal and settle."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "tablet",
+        "value": "1080px"
+      },
+      {
+        "name": "mobile",
+        "value": "640px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Cobalt Primary Button",
+      "kind": "button",
+      "refersTo": "button-cobalt",
+      "description": "Primary index-card call to action.",
+      "html": "<button class=\"ds-btn-cobalt\">PULL myRAG →</button>",
+      "css": ".ds-btn-cobalt { background: #274c8c; color: #f6eedb; border: 1.5px solid #274c8c; padding: 10px 18px; border-radius: 2px; font-family: 'JetBrains Mono', monospace; font-size: 12px; font-weight: 600; letter-spacing: 0.04em; cursor: pointer; transition: background-color 160ms ease, transform 140ms ease; } .ds-btn-cobalt:hover { background: #1d3c70; transform: translateY(-1px); } .ds-btn-cobalt:focus-visible { outline: 2.5px solid #274c8c; outline-offset: 2px; }"
+    },
+    {
+      "name": "Crimson Outline Button",
+      "kind": "button",
+      "refersTo": "button-crimson",
+      "description": "Secondary high-priority action such as Resume PDF download.",
+      "html": "<button class=\"ds-btn-crimson\">DOWNLOAD RESUME</button>",
+      "css": ".ds-btn-crimson { background: transparent; color: #b5382b; border: 1.5px solid #b5382b; padding: 10px 16px; border-radius: 2px; font-family: 'JetBrains Mono', monospace; font-size: 12px; font-weight: 600; letter-spacing: 0.04em; cursor: pointer; transition: background-color 160ms ease, color 160ms ease; } .ds-btn-crimson:hover { background: #b5382b; color: #f6eedb; } .ds-btn-crimson:focus-visible { outline: 2.5px solid #274c8c; outline-offset: 2px; }"
+    },
+    {
+      "name": "Brushed Brass Action",
+      "kind": "button",
+      "refersTo": "button-brass",
+      "description": "Top-bar download action over dark walnut ground.",
+      "html": "<button class=\"ds-btn-brass\">RESUME PDF</button>",
+      "css": ".ds-btn-brass { background: linear-gradient(180deg, #f0cf80, #d7b25f 58%, #9a732b); color: #1f1408; border: 1px solid #432f11; padding: 8px 14px; border-radius: 2px; font-family: 'JetBrains Mono', monospace; font-size: 11.5px; font-weight: 600; letter-spacing: 0.06em; cursor: pointer; } .ds-btn-brass:hover { filter: brightness(1.06); } .ds-btn-brass:focus-visible { outline: 2.5px solid #f0cf80; outline-offset: 2px; }"
+    },
+    {
+      "name": "Ink Stamp",
+      "kind": "chip",
+      "description": "Rotated verification rubber stamp inside index cards.",
+      "html": "<span class=\"ds-stamp\">STAMP: VERIFIED</span>",
+      "css": ".ds-stamp { font-family: 'JetBrains Mono', monospace; font-size: 11px; font-weight: 600; letter-spacing: 0.1em; color: #b5382b; border: 1.5px solid #b5382b; padding: 3px 9px; transform: rotate(-1.5deg); display: inline-block; background: rgba(181, 56, 43, 0.05); }"
+    },
+    {
+      "name": "Brass Drawer Button",
+      "kind": "custom",
+      "refersTo": "drawer-button",
+      "description": "Signature oak drawer with riveted brushed-brass label plate.",
+      "html": "<button class=\"ds-drawer\"><span class=\"ds-plate\">02 · myRAG</span><span class=\"ds-pull\"></span></button>",
+      "css": ".ds-drawer { width: 320px; background: linear-gradient(180deg, #6e492b, #4f331d); border: 2px solid #24160c; border-radius: 2px; padding: 14px 16px; display: flex; align-items: center; justify-content: space-between; cursor: pointer; } .ds-drawer:hover { filter: brightness(1.08); } .ds-drawer:focus-visible { outline: 2.5px solid #f0cf80; outline-offset: 2px; } .ds-plate { background: linear-gradient(180deg, #f0cf80, #d7b25f 52%, #9a732b); color: #1f1408; border: 1.5px solid #432f11; padding: 8px 14px; font-family: 'JetBrains Mono', monospace; font-size: 11.5px; font-weight: 600; } .ds-pull { width: 50px; height: 12px; background: linear-gradient(180deg, #f0cf80, #7d5b1f); border-radius: 3px; border: 1px solid #3c290c; }"
+    },
+    {
+      "name": "Catalog Query Input",
+      "kind": "input",
+      "description": "Recessed search input inside the walnut cabinet.",
+      "html": "<input class=\"ds-search\" type=\"search\" placeholder=\"Find pgvector, 422, PII, AWS…\" />",
+      "css": ".ds-search { width: 100%; background: #23160c; border: 1.5px solid #6b4c30; color: #f3ead8; padding: 10px 12px; font-family: 'JetBrains Mono', monospace; font-size: 12px; } .ds-search::placeholder { color: rgba(216, 200, 171, 0.56); } .ds-search:focus-visible { border-color: #d7b25f; outline: none; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Antique Reading-Room Card Catalog",
+    "overview": "This portfolio rejects generic dark-neon developer templates and flat SaaS bento grids in favor of a single, cohesive physical object: a warm-lit walnut-and-brass library card catalog sitting in an evening reading room. Every system in Atulya Juyal's resume becomes an addressable, pullable drawer — indexing `myRAG`, `myPR`, the NeGD internship, credentials, and the downloadable PDF resume as ruled cotton-linen index cards.\n\nMaterial authenticity carries the entire aesthetic: dark mahogany room lighting frames a beveled oak cabinet whose brass label plates and pulls catch warm lamp highlights. Clicking a drawer shifts it forward physically and deals a fresh linen index card onto a tilted three-deep stack, while scrolling down reveals the full Reading Table spread with brass-pinned archival sheets for recruiters who prefer linear scanning.",
+    "keyCharacteristics": [
+      "Tactile walnut and brushed-brass cabinet housing serving as primary navigation and live keyword search.",
+      "Ruled cotton-linen index cards (`#f6eedb`) with horizontal crimson top rules, punched rod-holes, and tilted card-stack depth.",
+      "Interactive proof modules embedded inside project cards (parent-child chunk magnifier, diff-hunk verifier, PII masking toggle), each explicitly labeled synthetic.",
+      "Reading Table full-width ledger below the fold ensuring every fact remains visible by default without requiring clicks."
+    ],
+    "rules": [
+      {
+        "name": "The Two-Ink Paper Rule",
+        "body": "On cotton-linen stock, only cobalt library ink (`#274c8c`) and crimson stamp ink (`#b5382b`) carry emphasis, reserving emerald (`#1c6b47`) strictly for cleared/verified states and amber highlight (`rgba(232, 184, 70, 0.42)`) strictly for matched chunks and clamped anchors.",
+        "section": "colors"
+      },
+      {
+        "name": "The Brass-Means-Action Rule",
+        "body": "Brushed brass never decorates prose; it identifies physical controls, handles, label plates, corner pins, and primary download actions over timber.",
+        "section": "colors"
+      }
+    ],
+    "dos": [
+      "Do keep all text on `#f6eedb` linen stock in `#1b1815` carbon, `#4b4338` muted, `#274c8c` cobalt, `#b5382b` crimson, or `#1c6b47` emerald for rock-solid contrast.",
+      "Do label every illustrative snippet (`SYNTHETIC EXAMPLE`, `SYNTHETIC SAMPLE`, `SYNTHETIC INPUT`) and trace all claims strictly to `PRODUCT.md` / `Atulya_Juyal_Resume.pdf`.",
+      "Do keep Reading Table ledger content `opacity: 1` by default so jump-scrolling or static captures never hit invisible sections.",
+      "Do support keyboard navigation (`/` search focus, `1–6` drawer jump, `↑/↓` tab cycling, `Esc` reset) and `prefers-reduced-motion: reduce`.",
+      "Do constrain flex/grid containers holding horizontally scrollable mobile drawers with `min-width: 0; max-width: 100%`."
+    ],
+    "donts": [
+      "Don't introduce neon glows, purple/cyan gradients, rounded SaaS pill chips, or gradient headline text.",
+      "Don't invent latency metrics, uptime figures, user counts, or benchmark claims.",
+      "Don't replace brass drawer plates or real `lucide-react` icons with emoji glyphs.",
+      "Don't hide essential resume links or project summaries exclusively inside collapsed interactive states — mirror them on the Reading Table below."
+    ]
+  },
+  "designMdFingerprint": {
+    "algorithm": "sha256",
+    "normalization": "lf-v1",
+    "digest": "0689e260a5cc9f0b96b7a863f8c20d2669e34aacbe1d1a939f91e22ef3a463f0"
+  }
+}
